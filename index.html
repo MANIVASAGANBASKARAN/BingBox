@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Sen:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css">
+  <title>bringbox — Movie Streaming</title>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="logo-container">
+        <h1 class="logo">bringbox</h1>
+      </div>
+      <div class="menu-container">
+        <ul class="menu-list">
+          <li class="menu-list-item active"><a href="index.html">Home</a></li>
+          <li class="menu-list-item"><a href="movies.html">Movies</a></li>
+          <li class="menu-list-item"><a href="series.html">Series</a></li>
+          <li class="menu-list-item"><a href="popular.html">Popular</a></li>
+          <li class="menu-list-item"><a href="trends.html">Trends</a></li>
+        </ul>
+      </div>
+      <div class="profile-container">
+        <img class="profile-picture" src="img/profile.jpeg" alt="User profile">
+        <div class="profile-text-container">
+          <span class="profile-text">Profile</span>
+          <i class="fas fa-caret-down"></i>
+        </div>
+        <div class="toggle" aria-label="Toggle dark mode" role="button" tabindex="0">
+          <i class="fas fa-moon toggle-icon" aria-hidden="true"></i>
+          <i class="fas fa-sun toggle-icon" aria-hidden="true"></i>
+          <div class="toggle-ball"></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <i class="left-menu-icon fas fa-search" aria-label="Search"></i>
+    <i class="left-menu-icon fas fa-home" aria-label="Home"></i>
+    <i class="left-menu-icon fas fa-users" aria-label="Community"></i>
+    <i class="left-menu-icon fas fa-bookmark" aria-label="Bookmarks"></i>
+    <i class="left-menu-icon fas fa-tv" aria-label="TV Shows"></i>
+    <i class="left-menu-icon fas fa-hourglass-start" aria-label="Coming Soon"></i>
+    <i class="left-menu-icon fas fa-shopping-cart" aria-label="Store"></i>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+    <div class="content-container">
+
+      <!-- FEATURED HERO 1 (Netflix-style) -->
+      <section class="featured-content hero-bg" style="background-image: url('img/f-1.jpg');">
+        <img class="featured-title" src="img/f-t-1.webp" alt="Armageddon">
+        <p class="featured-desc">A massive asteroid is on a collision course with Earth. NASA recruits a team of deep-core drillers led by Harry Stamper to drill into it and detonate a nuclear device — their only shot at saving humanity.</p>
+        <button class="featured-button"><i class="fas fa-play" aria-hidden="true"></i> Watch Now</button>
+      </section>
+
+      <!-- NEW RELEASES -->
+      <section class="movie-list-container">
+        <h2 class="movie-list-title">New Releases</h2>
+        <div class="movie-list-wrapper">
+          <i class="fas fa-chevron-left arrow arrow-left" aria-label="Scroll left"></i>
+          <div class="movie-list">
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/1.jpeg" alt="The Untouchables">
+              <span class="movie-list-item-title">The Untouchables</span>
+              <p class="movie-list-item-desc">Agent Eliot Ness builds an elite squad to take down Al Capone in Prohibition-era Chicago.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/2.jpeg" alt="Dune">
+              <span class="movie-list-item-title">Dune</span>
+              <p class="movie-list-item-desc">Paul Atreides is thrust into a deadly power struggle over the desert planet Arrakis.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/3.jpeg" alt="Dora the Explorer">
+              <span class="movie-list-item-title">Dora the Explorer</span>
+              <p class="movie-list-item-desc">Adventure-loving Dora heads to the city and soon finds herself on her biggest quest yet.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/4.jpeg" alt="1917">
+              <span class="movie-list-item-title">1917</span>
+              <p class="movie-list-item-desc">Two soldiers race across enemy territory to deliver a message that could save 1,600 lives.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/5.jpeg" alt="Avengers: Endgame">
+              <span class="movie-list-item-title">Avengers: Endgame</span>
+              <p class="movie-list-item-desc">The remaining Avengers reassemble for one final attempt to undo Thanos's destruction.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/6.jpeg" alt="Her">
+              <span class="movie-list-item-title">Her</span>
+              <p class="movie-list-item-desc">A lonely writer develops a profound relationship with an AI and questions what it means to connect.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/7.jpeg" alt="Interstellar">
+              <span class="movie-list-item-title">Interstellar</span>
+              <p class="movie-list-item-desc">Astronauts travel through a wormhole in search of a new home for humanity.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+          </div>
+          <i class="fas fa-chevron-right arrow arrow-right" aria-label="Scroll right"></i>
+        </div>
+      </section>
+
+      <!-- TRENDING NOW -->
+      <section class="movie-list-container">
+        <h2 class="movie-list-title">Trending Now</h2>
+        <div class="movie-list-wrapper">
+          <i class="fas fa-chevron-left arrow arrow-left" aria-label="Scroll left"></i>
+          <div class="movie-list">
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/8.jpeg" alt="Oppenheimer">
+              <span class="movie-list-item-title">Oppenheimer</span>
+              <p class="movie-list-item-desc">The story of J. Robert Oppenheimer and the race to build the world's first atomic bomb.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/9.jpeg" alt="Barbie">
+              <span class="movie-list-item-title">Barbie</span>
+              <p class="movie-list-item-desc">Barbie and Ken leave their perfect world to discover who they truly are in the real one.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/10.jpeg" alt="Killers of the Flower Moon">
+              <span class="movie-list-item-title">Killers of the Flower Moon</span>
+              <p class="movie-list-item-desc">In 1920s Oklahoma, oil-rich Osage Nation members are systematically murdered.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/11.jpeg" alt="Past Lives">
+              <span class="movie-list-item-title">Past Lives</span>
+              <p class="movie-list-item-desc">Two childhood sweethearts reconnect across decades in a bittersweet story of love and loss.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/12.jpeg" alt="Zone of Interest">
+              <span class="movie-list-item-title">Zone of Interest</span>
+              <p class="movie-list-item-desc">The commandant of Auschwitz builds his dream life next to the camp walls.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/1.jpeg" alt="Poor Things">
+              <span class="movie-list-item-title">Poor Things</span>
+              <p class="movie-list-item-desc">A young woman brought back to life embarks on an adventure across Europe discovering the world.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/1.jpeg" alt="All of Us Strangers">
+              <span class="movie-list-item-title">All of Us Strangers</span>
+              <p class="movie-list-item-desc">A screenwriter reconnects with the ghosts of his past and an unexpected new love in the present.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+          </div>
+          <i class="fas fa-chevron-right arrow arrow-right" aria-label="Scroll right"></i>
+        </div>
+      </section>
+
+      <!-- FEATURED HERO 2 (Netflix-style) -->
+      <section class="featured-content hero-bg" style="background-image: url('img/f-2.jpeg');">
+        <img class="featured-title" src="img/f-t-2.webp" alt="Featured movie">
+        <p class="featured-desc">An epic tale of survival, courage, and the will to fight back. This season's most talked-about film is now available to stream.</p>
+        <button class="featured-button"><i class="fas fa-play" aria-hidden="true"></i> Watch Now</button>
+      </section>
+
+      <!-- STAFF PICKS -->
+      <section class="movie-list-container">
+        <h2 class="movie-list-title">Staff Picks</h2>
+        <div class="movie-list-wrapper">
+          <i class="fas fa-chevron-left arrow arrow-left" aria-label="Scroll left"></i>
+          <div class="movie-list">
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/1.jpeg" alt="The Godfather">
+              <span class="movie-list-item-title">The Godfather</span>
+              <p class="movie-list-item-desc">The aging patriarch of an organized crime dynasty transfers control to his reluctant son.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/2.jpeg" alt="Blade Runner 2049">
+              <span class="movie-list-item-title">Blade Runner 2049</span>
+              <p class="movie-list-item-desc">A new blade runner uncovers a buried secret that could plunge society into chaos.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/15.jpeg" alt="Parasite">
+              <span class="movie-list-item-title">Parasite</span>
+              <p class="movie-list-item-desc">A struggling family infiltrates a wealthy household until a shocking discovery unravels everything.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/3.jpeg" alt="No Country for Old Men">
+              <span class="movie-list-item-title">No Country for Old Men</span>
+              <p class="movie-list-item-desc">A hunter stumbles upon drug money and finds himself hunted by an unstoppable force.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/4.jpeg" alt="Arrival">
+              <span class="movie-list-item-title">Arrival</span>
+              <p class="movie-list-item-desc">A linguist recruited to communicate with aliens finds their language reshaping her perception of time.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/5.jpeg" alt="Moonlight">
+              <span class="movie-list-item-title">Moonlight</span>
+              <p class="movie-list-item-desc">Told in three chapters, a young man searches for identity through the streets of Miami.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/1.jpeg" alt="Eternal Sunshine">
+              <span class="movie-list-item-title">Eternal Sunshine</span>
+              <p class="movie-list-item-desc">After a breakup, a couple erases each other from their memories — only to fall in love again.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+          </div>
+          <i class="fas fa-chevron-right arrow arrow-right" aria-label="Scroll right"></i>
+        </div>
+      </section>
+
+      <!-- ACTION & THRILLERS -->
+      <section class="movie-list-container">
+        <h2 class="movie-list-title">Action &amp; Thrillers</h2>
+        <div class="movie-list-wrapper">
+          <i class="fas fa-chevron-left arrow arrow-left" aria-label="Scroll left"></i>
+          <div class="movie-list">
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/17.jpg" alt="Mad Max: Fury Road">
+              <span class="movie-list-item-title">Mad Max: Fury Road</span>
+              <p class="movie-list-item-desc">A rebel warrior and a drifter flee a tyrant in one relentless two-hour chase across the desert.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/18.jpg" alt="Mission: Impossible">
+              <span class="movie-list-item-title">Mission: Impossible</span>
+              <p class="movie-list-item-desc">Ethan Hunt and his team take on an impossible mission with stunts that defy belief.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/19.jpg" alt="John Wick">
+              <span class="movie-list-item-title">John Wick</span>
+              <p class="movie-list-item-desc">A retired hitman goes back to work after gangsters steal his car and kill his dog.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/7.jpeg" alt="The Dark Knight">
+              <span class="movie-list-item-title">The Dark Knight</span>
+              <p class="movie-list-item-desc">Batman faces his greatest test when the Joker begins tearing Gotham apart without motive or rules.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/1.jpeg" alt="Heat">
+              <span class="movie-list-item-title">Heat</span>
+              <p class="movie-list-item-desc">A veteran detective and a master thief locked in a cat-and-mouse game across Los Angeles.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/1.jpeg" alt="Sicario">
+              <span class="movie-list-item-title">Sicario</span>
+              <p class="movie-list-item-desc">An FBI agent joins a shadowy task force to bring down a cartel — where nothing is what it seems.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+            <div class="movie-list-item">
+              <img class="movie-list-item-img" src="img/1.jpeg" alt="Prisoners">
+              <span class="movie-list-item-title">Prisoners</span>
+              <p class="movie-list-item-desc">When two girls go missing, a desperate father takes matters into his own hands.</p>
+              <button class="movie-list-item-button">Watch</button>
+            </div>
+          </div>
+          <i class="fas fa-chevron-right arrow arrow-right" aria-label="Scroll right"></i>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
